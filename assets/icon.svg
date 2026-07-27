@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Fresh Reload icon">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172554"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="34" y1="31" x2="91" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <path d="M95 45V24l-8.4 8.4A42 42 0 1 0 104 72h-15a27 27 0 1 1-11-21.7L67 61h28V45Z" fill="url(#ring)"/>
+  <path d="M66 48 49 76h14l-3 24 20-33H66V48Z" fill="#facc15" stroke="#fef08a" stroke-width="2" stroke-linejoin="round"/>
+</svg>

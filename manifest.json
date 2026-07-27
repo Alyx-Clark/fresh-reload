@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Fresh Reload",
+  "description": "Clear Chrome's browser cache and hard-reload the current page with one click.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "109",
+  "permissions": [
+    "activeTab",
+    "browsingData"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Clear browser cache & hard reload",
+    "default_icon": {
+      "16": "assets/icon-16.png",
+      "32": "assets/icon-32.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icon-16.png",
+    "32": "assets/icon-32.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  }
+}

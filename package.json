@@ -1,0 +1,12 @@
+{
+  "name": "fresh-reload",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:chrome": "node test/chrome-e2e.mjs",
+    "check": "node --check src/reload.js && node --check src/background.js && npm test",
+    "package": "bash scripts/package.sh"
+  }
+}

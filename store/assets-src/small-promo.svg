@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="280" viewBox="0 0 440 280">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="20" x2="410" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172554"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="440" height="280" rx="26" fill="url(#bg)"/>
+  <circle cx="380" cy="42" r="96" fill="#5eead4" opacity=".16"/>
+  <circle cx="64" cy="260" r="90" fill="#818cf8" opacity=".14"/>
+  <g transform="translate(42 43)">
+    <rect width="90" height="90" rx="23" fill="#111f45" stroke="#334a7c"/>
+    <path d="M68 34V18l-7 7a31 31 0 1 0 13 28H62a19 19 0 1 1-8-15l-9 9h23V34Z" fill="#5eead4"/>
+    <path d="m45 34-13 22h11l-2 19 16-27H46l-1-14Z" fill="#facc15"/>
+  </g>
+  <text x="158" y="74" fill="#5eead4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="760" letter-spacing="1.8">FRESH RELOAD</text>
+  <text x="158" y="109" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" font-weight="720">Click. Clear. Reload.</text>
+  <text x="42" y="180" fill="#e2e8f0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="18">Clear Chrome's browser cache</text>
+  <text x="42" y="210" fill="#e2e8f0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="18">and hard-reload the active page.</text>
+  <rect x="42" y="235" width="150" height="3" rx="1.5" fill="#5eead4"/>
+</svg>
