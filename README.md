@@ -2,6 +2,10 @@
 
 Fresh Reload is a one-click Chrome extension for web developers and anyone who needs a truly fresh page load.
 
+Explore Fresh Reload and the rest of the Owlexio collection at:
+
+https://owlexio-extensions.pages.dev
+
 Click its toolbar icon to:
 
 1. Clear Chrome's browser cache.

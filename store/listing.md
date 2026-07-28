@@ -27,6 +27,15 @@ SUPPORT
 Support future extensions:
 https://www.buymeacoffee.com/owlexio
 
+MORE BY OWLEXIO
+
+Explore all Owlexio extensions:
+https://owlexio-extensions.pages.dev
+
+## Homepage URL
+
+https://owlexio-extensions.pages.dev
+
 ## Category
 
 Developer Tools
